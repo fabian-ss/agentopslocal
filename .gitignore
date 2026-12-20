@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.venv/
+
+# macOS Finder metadata (not product Source)
+.DS_Store
+**.zip
+/agentops-source/.agentops/semantic.sqlite-wal
+/agentops-source/.agentops/semantic.sqlite-shm
+vento
+.agentops
